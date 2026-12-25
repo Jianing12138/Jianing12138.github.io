@@ -1,874 +1,939 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
-  <head>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-RFR2GFKT75"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  
-    gtag('config', 'G-RFR2GFKT75');
-  </script> -->
-  <!-- Google Tag Manager -->
-  <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  })(window,document,'script','dataLayer','GTM-NC38VTD');</script> -->
-  <!-- End Google Tag Manager -->
-
+<head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <!-- <meta http-equiv="refresh" content="0; URL=https://cs.stanford.edu/~leoyuan/"> -->
-
   <meta name="viewport" content="width=device-width, initial-scale=1">
-	  
-	<!-- <meta name="google-site-verification" content="u_--0s_Uw50r4zCgRrzltkmFhNCduYOJwPGlKVTuNJU" /> -->
 
-  <title>Jianing CHEN</title>
-  <meta name="description" content="Jianing Chen - PhD candidate at Harbin Institute of Technology & City University of Hong Kong. Research in game theory, distributed optimization, Nash equilibrium, multi-agent systems."/>
-<meta name="keywords" content="Jianing Chen, Game Theory, Distributed Optimization, Nash Equilibrium, Multi-Agent Systems, Control Theory"/>
-  
+  <title>Jianing CHEN | KIOS, University of Cyprus</title>
+  <meta name="description" content="Jianing Chen — Postdoctoral Researcher at KIOS Research and Innovation Center of Excellence, University of Cyprus. Research in game theory, distributed optimization, Nash equilibrium, and multi-agent systems.">
+  <meta name="keywords" content="Jianing Chen, Postdoctoral Researcher, KIOS, University of Cyprus, Game Theory, Distributed Optimization, Nash Equilibrium, Multi-Agent Systems, Control Theory">
 
   <link rel="shortcut icon" href="images/J.jpeg">
-  <link rel="stylesheet" href="main.css">
-  <link rel="stylesheet" href="css/custom.css">
+
+  <!-- Refined academic typography with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icon sets -->
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="css/academicons.css"/>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
-
-  <script src="js/jquery-2.1.3.min.js"> </script>
-
-  <!--[if lt IE 9]>
-<script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/r29/html5.min.js">
-</script>
-<![endif]-->
-
-  <script type="text/javascript">
-    function ShowHide(divId, linkDivId) {
-        if(document.getElementById(divId).style.display == 'none') {
-            document.getElementById(divId).style.display='block';
-            document.getElementById(linkDivId).style.display='none'; // Hide the "read more" link
-        }
-        else {
-            document.getElementById(divId).style.display = 'none';
-        }
-    }
-  </script>
-
-  <style>
-    /* 为所有列表项设置样式 */
-    li.indented {
-        position: relative;
-        padding-left: 90px; /* 这是对齐效果的关键，可以根据实际内容调整这个值 */
-    }
-
-    li.indented::before {
-        content: attr(data-date);
-        position: absolute;
-        left: 0;
-        top: 0;
-        white-space: nowrap;
-    }
-.pub-left img.intro-img {
-      width: 120px !important;       
-      height: 160px !important;      
-      /* 改为 contain，保证不管横图竖图都能完整显示不被乱裁 */
-      object-fit: contain !important;  
-      background-color: #ffffff;     /* 空白处用白色填充 */
-      padding: 3px !important;       /* 加一点内边距，像个相框 */
-      border: 1px solid #ddd !important; 
-      border-radius: 2px !important; 
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); /* 阴影调柔和 */
-    }
-
-    /* 2. 左侧图片容器加一点右边距，让图文不要太挤 */
-    .pub-left {
-      width: 145px !important; 
-      flex-shrink: 0;
-      margin-right: 20px !important; 
-    }
-
-    /* 3. 整体条目：改为【顶部对齐】(flex-start)，解决文字悬空问题 */
-    .pub {
-      display: flex;
-      align-items: flex-start !important; /* 关键：顶部对齐 */
-      margin-bottom: 30px !important; 
-    }
-
-    /* 4. 右侧文字块：控制行间距 */
-    .pub-right {
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      margin-top: -2px; /* 微调标题与图片顶部的对齐 */
-    }
-    
-    /* 5. 稍微优化右侧文字的间距 */
-    .pub-right .title { margin-bottom: 6px; line-height: 1.3; }
-    .pub-right .authors { margin-bottom: 4px; }
-    .pub-right .publish { margin-bottom: 4px; }
-  </style>
-  
-
-  
+  <!-- New refined stylesheet (original index.html and main.css remain untouched) -->
+  <link rel="stylesheet" href="css/style_new.css">
 </head>
-
 
 <body>
 
-    <!-- Google Tag Manager (noscript) -->
-<!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NC38VTD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> -->
-<!-- End Google Tag Manager (noscript) -->
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="wrapper header-inner">
+      <a href="#top" class="site-brand-mobile">Jianing CHEN</a>
 
-    <header class="site-header">
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 18 15" aria-hidden="true">
+            <path fill="currentColor" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+            <path fill="currentColor" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+            <path fill="currentColor" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+          </svg>
+        </button>
 
-  <div class="wrapper">
-<nav class="site-nav">
-  <a href="#" class="menu-icon">
-    <svg viewBox="0 0 18 15">
-      <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
-      <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
-      <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
-    </svg>
-  </a>
+        <div class="trigger">
+          <a class="page-link" href="#bio">Biography</a>
+          <a class="page-link" href="#timeline">Experiences</a>
+          <a class="page-link" href="#publications">Publications</a>
+          <a class="page-link" href="#awards">Honors &amp; Awards</a>
+          <a class="page-link" href="#academicservices">Academic Services</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-  <div class="trigger">
-    <a class="page-link" href="#bio"><b>Biography</b></a>
-    <a class="page-link" href="#timeline"><b>Experiences</b></a>
-    <a class="page-link" href="#publications"><b>Publications</b></a>
-    <a class="page-link" href="#awards"><b>Honors & Awards</b></a>
-    <a class="page-link" href="#academicservices"><b>Academic Services </b></a>
-    <!--<a class="page-link" href="#otherprojects">Projects</a>-->
-    <!-- Button for Posts -->
-  </div>
-</nav>
-  </div>
-</header>
-
-  <div id="profile-cover" class="cover shallow-bg img-responsive"> 
+  <!-- Hero Cover Banner & Frosted Profile Card -->
+  <section id="top" class="cover shallow-bg">
     <div id="profile-namecard" class="profile-wrapper wrapper-light">
-      <div id="my-pic" class="profile-col profile-col-1">
-        <img id="profile-avatar" src="images/myself.jpg" alt="Me" class="circle-img border-dark"/>
-      </div>
-      <div id="my-contact" class="profile-col profile-col-2">
-        <div id="my-name" class="text-grey-dark">
-          Jianing CHEN<br>
-        </div>
-        <div id="my-title" class="text-grey">
-          Harbin Institute of Technology & City University of Hong Kong
-        </div>
-        <div id="my-email" class="text-grey-light">
-          chenjianing6511 [at] outlook.com
-        </div>
-
-	</div>
-        <div class="social-media">
-          <a href="https://scholar.google.com/citations?user=QU-EMgYAAAAJ&hl=zh-CN" target="_blank" class="icon-button linkedin">
-          <i class="ai ai-google-scholar-square icon-linkedin"></i>
-            <span></span>
-          </a>
-
-          <a href="https://github.com/Jianing12138" target="_blank" class="icon-button github">
-            <i class="fa fa-github icon-github"></i>
-            <span></span>
-          </a>
-
-          <a href="https://www.linkedin.com/in/jianing-chen-7b703a3a5/" target="_blank" class="icon-button linkedin">
-            <i class="fa fa-linkedin icon-linkedin"></i>
-            <span></span>
-          </a>
-         
-          <a href="work/Jianing CV.pdf" target="_blank" class="icon-button github">
-            <i class="ai ai-cv icon-github"></i>
-            <span></span>
-          </a>
-
-          <a href="mailto:chenjianing6511@outlook.com" target="_blank" class="icon-button linkedin">
-            <i class="fa fa-envelope icon-linkedin"></i>
-            <span></span>
-          </a>
-        </div>
+      <div id="my-pic" class="profile-col-1">
+        <img id="profile-avatar" src="images/myself.jpg" alt="Jianing Chen" class="circle-img">
       </div>
 
-      <!-- <div id="my-desc" class="profile-col profile-col-2 hide">
-        <div id="my-desc-title">
-          Another me.
+      <div id="my-contact" class="profile-col-2">
+        <div id="my-name">Jianing CHEN</div>
+        <div id="my-role">Postdoctoral Researcher</div>
+        <div id="my-title">
+          <a href="https://www.kios.ucy.ac.cy/about-us-kios-at-a-glance/" target="_blank" rel="noopener noreferrer">KIOS Research and Innovation Center of Excellence</a>,
+          <a href="https://www.ucy.ac.cy/" target="_blank" rel="noopener noreferrer">University of Cyprus</a>
         </div>
-        <div id="my-desc-content">
-          I enjoy running, traveling, hiking, movies, music and so much more<br>
+        <div id="my-email">
+          <i class="fa fa-envelope-o" aria-hidden="true"></i>
+          <a href="mailto:chenjianing6511@outlook.com">chenjianing6511 [at] outlook.com</a>
         </div>
-      </div> -->
+
+        <div class="social-media" aria-label="Academic and social links">
+          <a href="https://scholar.google.com/citations?user=QU-EMgYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="icon-button scholar" title="Google Scholar" aria-label="Google Scholar">
+            <i class="ai ai-google-scholar-square" aria-hidden="true"></i>
+            <span></span>
+          </a>
+
+          <a href="https://orcid.org/0009-0009-7974-4929" target="_blank" rel="noopener noreferrer" class="icon-button orcid" title="ORCID" aria-label="ORCID">
+            <i class="ai ai-orcid" aria-hidden="true"></i>
+            <span></span>
+          </a>
+
+          <a href="https://github.com/Jianing12138" target="_blank" rel="noopener noreferrer" class="icon-button github" title="GitHub" aria-label="GitHub">
+            <i class="fa fa-github" aria-hidden="true"></i>
+            <span></span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/jianing-chen-7b703a3a5/" target="_blank" rel="noopener noreferrer" class="icon-button linkedin" title="LinkedIn" aria-label="LinkedIn">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+            <span></span>
+          </a>
+
+          <a href="work/Jianing CV.pdf" target="_blank" rel="noopener noreferrer" class="icon-button cv" title="Curriculum Vitae" aria-label="Curriculum Vitae">
+            <i class="ai ai-cv" aria-hidden="true"></i>
+            <span></span>
+          </a>
+
+          <a href="mailto:chenjianing6511@outlook.com" class="icon-button email" title="Email" aria-label="Email">
+            <i class="fa fa-envelope" aria-hidden="true"></i>
+            <span></span>
+          </a>
+        </div>
+      </div>
     </div>
-  </div>
-  <!-- <script type="text/javascript">
-    function deepFeature()
-    {
-      $('#profile-avatar').attr('src', 'images/self-portrait/deep-me.jpg');
-      $('#profile-avatar').removeClass('border-dark');
-      $('#profile-avatar').addClass('border-bright');
+  </section>
 
-      $('#profile-cover').removeClass('shallow-bg');
-      $('#profile-cover').addClass('deep-bg');
-      
-      $('#profile-namecard').removeClass('wrapper-light');
-      $('#profile-namecard').addClass('wrapper-dark');
-      
-      $('#my-desc').removeClass('hide');
-      $('#my-contact').addClass('hide');    
-      // console.log('Move in now...');
-    }
+  <!-- Main Body -->
+  <main class="page-content">
+    <div class="wrapper">
 
-    function shallowFeature()
-    {
-      $('#profile-avatar').attr('src', 'images/self-portrait/me.jpg');
-      $('#profile-avatar').removeClass('border-bright');
-      $('#profile-avatar').addClass('border-dark');
+      <!-- Biography / About -->
+      <section id="bio" class="section-card">
+        <h1 class="md-heading">
+          <i class="fa fa-id-card" aria-hidden="true"></i>
+          About
+        </h1>
 
-      $('#profile-cover').removeClass('deep-bg');
-      $('#profile-cover').addClass('shallow-bg');
-      
-      $('#profile-namecard').removeClass('wrapper-dark');
-      $('#profile-namecard').addClass('wrapper-light');
-      
-      $('#my-contact').removeClass('hide');
-      $('#my-desc').addClass('hide');
-      // console.log('Move out now...');
-    }
+        <p class="bio-intro">
+          I am currently a <strong>Postdoctoral Researcher</strong> at the
+          <a href="https://www.kios.ucy.ac.cy/about-us-kios-at-a-glance/" target="_blank" rel="noopener noreferrer">KIOS Research and Innovation Center of Excellence</a>,
+          <a href="https://www.ucy.ac.cy/" target="_blank" rel="noopener noreferrer">University of Cyprus</a>.
+          I received my Ph.D. in 2026 from the Department of Mathematics at
+          <a href="https://www.hit.edu.cn/" target="_blank" rel="noopener noreferrer">Harbin Institute of Technology</a>
+          and the Department of Systems Engineering at
+          <a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener noreferrer">City University of Hong Kong</a>.
+          My research focuses on game theory, distributed optimization, Nash equilibrium seeking, and multi-agent systems.
+          I am always looking for related collaborations — if you are interested in chatting with me, feel free to drop me an
+          <a href="mailto:chenjianing6511@outlook.com">email</a>.
+        </p>
 
-    $(function() { 
-      $('#my-pic').hover(deepFeature, shallowFeature);
-    })
+        <div class="bio-columns">
+          <div>
+            <h2 class="sub-heading">
+              <i class="fa fa-star" aria-hidden="true"></i>
+              Interests
+            </h2>
+            <ul class="interest-list">
+              <li>
+                <span class="interest-name">Distributed optimization</span>
+                <div class="interest-tags">
+                  <a class="interest-tag" href="https://ieeexplore.ieee.org/abstract/document/10174661" target="_blank" rel="noopener noreferrer">Flocking</a>
+                  <a class="interest-tag" href="https://www.sciencedirect.com/science/article/pii/S0925231226021454" target="_blank" rel="noopener noreferrer">Privacy-preserving</a>
+                </div>
+              </li>
+              <li>
+                <span class="interest-name">Continuous game — NE seeking</span>
+                <div class="interest-tags">
+                  <a class="interest-tag" href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523000567" target="_blank" rel="noopener noreferrer">Dead zone</a>
+                  <a class="interest-tag" href="https://ieeexplore.ieee.org/abstract/document/10904330" target="_blank" rel="noopener noreferrer">Unbalanced graph</a>
+                  <a class="interest-tag" href="https://arxiv.org/pdf/2504.19229" target="_blank" rel="noopener noreferrer">Semi-Markov</a>
+                  <a class="interest-tag" href="https://www.sciencedirect.com/science/article/pii/S0893608026003813" target="_blank" rel="noopener noreferrer">Attack-resilient</a>
+                </div>
+              </li>
+              <li>
+                <span class="interest-name">Continuous game — GNE seeking</span>
+                <div class="interest-tags">
+                  <a class="interest-tag" href="https://www.sciencedirect.com/science/article/pii/S0005109824003297" target="_blank" rel="noopener noreferrer">Event-triggered</a>
+                  <a class="interest-tag" href="https://ieeexplore.ieee.org/abstract/document/11177589" target="_blank" rel="noopener noreferrer">Fully distributed</a>
+                  <a class="interest-tag" href="https://ieeexplore.ieee.org/document/11479678" target="_blank" rel="noopener noreferrer">Online game</a>
+                </div>
+              </li>
+              <li>
+                <span class="interest-name">Discrete game — NE seeking</span>
+                <div class="interest-tags">
+                  <a class="interest-tag" href="https://arxiv.org/pdf/2503.22969" target="_blank" rel="noopener noreferrer">CNA</a>
+                </div>
+              </li>
+              <li>
+                <span class="interest-name">Cloud computing</span>
+                <div class="interest-tags">
+                  <a class="interest-tag" href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2561570" target="_blank" rel="noopener noreferrer">Cloud</a>
+                </div>
+              </li>
+            </ul>
+          </div>
 
-  </script> -->
-
-<div class="page-content">
-<div class="wrapper">
-<div id="bio" class="bio">
-
-  <h1 class="md-heading text-left">
-    <i class="fa fa-id-card" aria-hidden="true"></i>
-    About
-  </h1>
-  <div class="bio-body" style="overflow:hidden;">
-    <p>
-I received my Ph.D. in 2026 from the Department of Mathematics at <a href="https://www.hit.edu.cn/" target="_blank">Harbin Institute of Technology</a> and the Department of Systems Engineering at <a href="https://www.cityu.edu.hk/" target="_blank">City University of Hong Kong</a>. My research focuses on game theory and distributed optimization. I am currently on the job market.
- 
-I'm always looking for related collaboration. If you are interested to chat with me, feel free to drop me an <a href="mailto:chenjianing6511@outlook.com" target="_blank">email</a>.
-
-      <br>
-    </p>
-
-    <div style="width: 50%; float:left">
-			<h3>
-		    <i class="fa fa-star" aria-hidden="true"></i>
-		    <strong>Interests</strong>
-			</h3>
-      <ul>
-        <!-- <li><b>Distributed optimization and game theory</b></li> -->
-        <li><b>Distributed optimization</b></li>
-        <a href="https://ieeexplore.ieee.org/abstract/document/10174661" target="_blank">[Flocking]</a>
-        <li><b>Continuous game-NE seeking</b></li>
-        <a href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523000567" target="_blank">[Dead zone]</a><a href="https://ieeexplore.ieee.org/abstract/document/10904330" target="_blank">[Unbalanced graph]</a><a href="https://arxiv.org/pdf/2504.19229" target="_blank">[Semi-Markov]</a>
-        <li><b>Continuous game-GNE seeking</b></li>
-        <a href="https://www.sciencedirect.com/science/article/abs/pii/S0005109824003297" target="_blank">[Event-triggered]</a><a href="https://ieeexplore.ieee.org/abstract/document/11177589" target="_blank">[Fully distributed]</a>
-        <li><b>Discrete game-NE seeking</b></li>
-        <a href="https://arxiv.org/pdf/2503.22969" target="_blank">[CNA]</a>
-	<li><b>Cloud computing</b></li>
-	<a href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2561570?casa_token=vXHd00p6CPgAAAAA%3AkI8sH6fRT6uhqEXxM9zypFq8jbI_Lu7hHhkqEZJnqdXkiSoryZwQu4pdHB6AlRBZUVC12zJPdRA" target="_blank">[Cloud]</a>
-      </ul>
-    </div>
-
-    <div style="width: 50%; float:right">
-			<h3>
-				<i class="fa fa-graduation-cap" aria-hidden="true"></i>
-				<strong>Education</strong>
-			</h3>
-			<b>City University of Hong Kong</b><br>
-			<ul>
-        <li>Ph.D in Systems Engineering, Sep. 2023 - Sep. 2026</li>
-        <li>Mentor: <a href="https://www.cityu.edu.hk/sye/mecdang.htm" target="_blank">Prof. Chuangyin Dang</a> </li>
-      </ul>
-      <b>Harbin Institute of Technology</b><br>
-        <ul>
-          <li>Ph.D in Mathematics, Sep. 2021 - Sep. 2026</li>
-          <li>Mentor: <a href="https://homepage.hit.edu.cn/qin?lang=zh" target="_blank">Prof. Sitian Qin</a></li>
-        </ul>
-      <b>Harbin Institute of Technology</b><br>
-      <ul>
-        <li>B.S in Mathematics, Sep. 2017 - Jun. 2021</li>
-        <li>Mentor: <a href="https://homepage.hit.edu.cn/qin?lang=zh" target="_blank">Prof. Sitian Qin</a></li>
-      </ul>
-    </div>
-  
-  </div>
-</div>
-
-<!-- <div id="news" class="bio">
-  <h1 class="md-heading text-left">
-    <i class="fa fa-tasks" aria-hidden="true"></i>
-    News
-  </h1>  
-  <ul>
-    	<li class="indented" data-date="[Feb, 2024]"> Give a talk on <a href="https://arxiv.org/pdf/2402.03675.pdf">protein-protein interaction prediction</a> to <a href="https://jian-tang.com/students/">Jian Tang's group</a>. [<a href="files/ppiretrieval.pdf">Slide</a>]</li>
-	<li class="indented" data-date="[Dec, 2023]"> Give a talk on <a href="https://arxiv.org/pdf/2304.14621.pdf">structure-based molecule design</a> at LoG2023 Montreal. [<a href="files/mudiff.pdf">Slide</a>][<a href="https://www.youtube.com/watch?v=Z5l-gaV-DUo">Video</a>]</li>
-    	<li class="indented" data-date="[Nov, 2023]"> One paper accepted to 2nd Learning on Graphs Conference.</li>
-    	<li class="indented" data-date="[Oct, 2023]"> One paper accepted to 37th Conference on Neural Information Processing Systems.</li>
-    	<li class="indented" data-date="[Sep, 2023]"> One paper accepted to 12th International Conference on Complex Networks and their Applications.</li>
-   	<li class="indented" data-date="[Oct, 2022]"> One paper accepted to 36th Conference on Neural Information Processing Systems, GLFrontiers, and selected for <b><span style="color: red;">Oral</span></b> presentation.</li>
-   	<li class="indented" data-date="[Oct, 2022]"> Two papers accepted to 36th Conference on Neural Information Processing Systems, and one paper selected for <b><span style="color: red;">Spotlight</span></b> presentation.</li>
-  </ul>
-</div> -->
-
-<!-- <div class="wrapper"> -->
-  <div id="timeline" class="timeline-brief">
-    <h1 class="md-heading text-left">
-      <i class="fa fa-tasks" aria-hidden="true"></i>
-      Experiences
-    </h1>
-  
-    <div class="timeline-body">
-      <div class="timeline-item">
-        <div class="timeline-date">
-          <img class="social-icon" src="images/cityu.png"/>
-          Jan, 2025 - Dec, 2025
+          <div>
+            <h2 class="sub-heading">
+              <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+              Education
+            </h2>
+            <ul class="edu-list">
+              <li class="edu-item">
+                <div class="edu-school">City University of Hong Kong</div>
+                <div class="edu-degree">Ph.D. in Systems Engineering <span class="edu-date">· Sep. 2023 – Sep. 2026</span></div>
+                <div class="edu-mentor">Mentor: <a href="https://www.cityu.edu.hk/sye/mecdang.htm" target="_blank" rel="noopener noreferrer">Prof. Chuangyin Dang</a></div>
+                <div class="edu-thesis">Thesis: <a href="https://scholars.cityu.edu.hk/en/studentTheses/algorithms-and-applications-for-distributed-nash-equilibrium-seek/" target="_blank" rel="noopener noreferrer"><em>Algorithms and Applications for Distributed Nash Equilibrium Seeking in Noncooperative Games under Complex Environments</em></a></div>
+              </li>
+              <li class="edu-item">
+                <div class="edu-school">Harbin Institute of Technology</div>
+                <div class="edu-degree">Ph.D. in Mathematics <span class="edu-date">· Sep. 2021 – Sep. 2026</span></div>
+                <div class="edu-mentor">Mentor: <a href="https://homepage.hit.edu.cn/qin?lang=zh" target="_blank" rel="noopener noreferrer">Prof. Sitian Qin</a></div>
+              </li>
+              <li class="edu-item">
+                <div class="edu-school">Harbin Institute of Technology</div>
+                <div class="edu-degree">B.S. in Mathematics <span class="edu-date">· Sep. 2017 – Jun. 2021</span></div>
+                <div class="edu-mentor">Mentor: <a href="https://homepage.hit.edu.cn/qin?lang=zh" target="_blank" rel="noopener noreferrer">Prof. Sitian Qin</a></div>
+              </li>
+            </ul>
+          </div>
         </div>
-        <div class="timeline-title">
-          Research Assistant @ <a href="https://www.cityu.edu.hk/" target="_blank">CityU</a>
-        </div>
-            <div class="timeline-desc">
-              <div class="timeline-host">
-                Supervisor: <a href="https://www.cityu.edu.hk/sye/mecdang.htm" target="_blank">Prof. Chuangyin Dang</a>
+      </section>
+
+      <!-- Experiences -->
+      <section id="timeline" class="section-card">
+        <h1 class="md-heading">
+          <i class="fa fa-briefcase" aria-hidden="true"></i>
+          Experiences
+        </h1>
+
+        <div class="timeline-body">
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">
+                <img
+                  class="org-logo"
+                  src="https://www.kios.ucy.ac.cy/wp-content/uploads/2022/02/010-KIOS-LOGO-FINAL-NEW-Small.png"
+                  alt="KIOS Logo"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+                >
+                <span class="org-logo-fallback" style="display:none;">KIOS</span>
+                <span>2026 – Present</span>
+              </div>
+              <div class="timeline-title">
+                Postdoctoral Researcher @ <a href="https://www.kios.ucy.ac.cy/about-us-kios-at-a-glance/" target="_blank" rel="noopener noreferrer">KIOS, University of Cyprus</a>
+              </div>
+              <div class="timeline-desc">
+                <div>KIOS Research and Innovation Center of Excellence</div>
+                <div class="timeline-host">
+                  Supervisors:
+                  <a href="https://www.kios.ucy.ac.cy/polycarpou/" target="_blank" rel="noopener noreferrer">Prof. Marios M. Polycarpou</a>
+                  &amp;
+                  <a href="https://www.kios.ucy.ac.cy/team/panayiotis-kolios/" target="_blank" rel="noopener noreferrer">Prof. Panayiotis Kolios</a>
+                </div>
               </div>
             </div>
           </div>
-  
-    <br>
-  </div>
-  </div>
 
-
-<div id="publications" class="publications">
-  <h1 class="md-heading text-left">
-    <i class="fa fa-file" aria-hidden="true"></i>
-    Publications (<button class="custom-button" id="show-selected-btn"> Show Representative </button> / <button class="custom-button" id="show-all-btn"> Show All </button>)
-  </h1>
-
-<div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/onlinegame.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">
+                <img class="org-logo" src="images/cityu.png" alt="CityU Logo">
+                <span>Jan, 2025 – Dec, 2025</span>
+              </div>
+              <div class="timeline-title">
+                Research Assistant @ <a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener noreferrer">City University of Hong Kong</a>
+              </div>
+              <div class="timeline-desc">
+                <div class="timeline-host">
+                  Supervisor: <a href="https://www.cityu.edu.hk/sye/mecdang.htm" target="_blank" rel="noopener noreferrer">Prof. Chuangyin Dang</a>
+                </div>
+              </div>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
+          </div>
+        </div>
+      </section>
+
+      <!-- Publications -->
+      <section id="publications" class="section-card">
+        <div class="pub-header-row">
+          <h1 class="md-heading">
+            <i class="fa fa-file-text" aria-hidden="true"></i>
+            Publications
+          </h1>
+
+          <div class="pub-controls">
+            <div class="pub-toggle" role="group" aria-label="Filter publications">
+              <button type="button" class="custom-button is-active" id="show-selected-btn" aria-pressed="true">
+                Representative (11)
+              </button>
+              <button type="button" class="custom-button" id="show-all-btn" aria-pressed="false">
+                All (15)
+              </button>
+            </div>
+            <a class="scholar-jump" href="https://scholar.google.com/citations?user=QU-EMgYAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">
+              <i class="ai ai-google-scholar" aria-hidden="true"></i>
+              Google Scholar
+            </a>
+          </div>
+        </div>
+
+        <div class="pub-list">
+
+          <!-- 1. IEEE TAC 2026 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://ieeexplore.ieee.org/document/11479678" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/onlinegame.png" alt="Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game" loading="lazy">
+              </a>
+            </div>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://ieeexplore.ieee.org/document/11479678" target="_blank" rel="noopener noreferrer">
+                  Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game
+                </a>
+              </div>
+              <div class="authors">
                 <b>Jianing Chen</b>, Sichen Qian, Chuangyin Dang, Sitian Qin
-              </font>
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-top">IEEE TAC (Regular Paper) 2026</span>
+                <span class="venue-details">IEEE Transactions on Automatic Control, vol. 71, no. 10, pp. 6479–6493</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://ieeexplore.ieee.org/document/11479678" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a class="pub-btn secondary" href="https://arxiv.org/abs/2409.04765" target="_blank" rel="noopener noreferrer">arXiv</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">IEEE TAC (Regular Paper) 2026</span>
-            </div>
-            <div class="tags">
-              [<a class="tag" href="https://ieeexplore.ieee.org/document/11479678" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
+          </article>
 
-<div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/ISA.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Predefined-time event-triggered generalized Nash equilibrium seeking for aggregative games and its application to smart charging system
+          <!-- 2. Neurocomputing 2026 (New verified publication) -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <!-- Replace this placeholder with an <img> screenshot of the paper's first page when available -->
+              <a class="pub-thumb-link" href="https://www.sciencedirect.com/science/article/pii/S0925231226021454" target="_blank" rel="noopener noreferrer" aria-label="View paper in Neurocomputing">
+                <div class="pub-sheet-placeholder">
+                  <div>
+                    <div class="sheet-top">
+                      <span class="sheet-publisher">Elsevier</span>
+                      <span class="sheet-year">2026</span>
+                    </div>
+                    <div class="sheet-journal">Neurocomputing</div>
+                    <div class="sheet-title-mini">Enhancing privacy and convergence speed in self-organizing networks: A prescribed-time fully distributed neurodynamic approach with verification scheme</div>
+                  </div>
+                  <div class="sheet-lines" aria-hidden="true">
+                    <div class="sheet-col"><span></span><span></span><span></span><span></span></div>
+                    <div class="sheet-col"><span></span><span></span><span></span><span></span></div>
+                  </div>
+                </div>
+              </a>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
-                <b>Jianing Chen</b>, Zhijie Chen, Sitian Qin, Xinrui Jiang
-              </font>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.sciencedirect.com/science/article/pii/S0925231226021454" target="_blank" rel="noopener noreferrer">
+                  Enhancing privacy and convergence speed in self-organizing networks: A prescribed-time fully distributed neurodynamic approach with verification scheme
+                </a>
+              </div>
+              <div class="authors">
+                Zhijie Chen, Jinbao Huang, <b>Jianing Chen</b>, Sitian Qin
+              </div>
+              <div class="publish">
+                <span class="venue-badge">Neurocomputing 2026</span>
+                <span class="venue-details">Vol. 703, Article 134747</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0925231226021454" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">ISA Transactions 2025</span>
-            </div>
-            <div class="tags">
-              [<a class="tag" href="https://www.sciencedirect.com/science/article/pii/S0019057825005932" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
+          </article>
 
-<div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/NN.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Disturbed Euler-Lagrange-based neurodynamic approach for nonsmooth noncooperative game with communication delay
+          <!-- 3. Neural Networks 2026 — Attack-resilient (New verified publication) -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <!-- Replace this placeholder with an <img> screenshot of the paper's first page when available -->
+              <a class="pub-thumb-link" href="https://www.sciencedirect.com/science/article/pii/S0893608026003813" target="_blank" rel="noopener noreferrer" aria-label="View paper in Neural Networks">
+                <div class="pub-sheet-placeholder">
+                  <div>
+                    <div class="sheet-top">
+                      <span class="sheet-publisher">Elsevier</span>
+                      <span class="sheet-year">2026</span>
+                    </div>
+                    <div class="sheet-journal">Neural Networks</div>
+                    <div class="sheet-title-mini">Attack-resilient adaptive distributed neurodynamic approach for solving noncooperative games</div>
+                  </div>
+                  <div class="sheet-lines" aria-hidden="true">
+                    <div class="sheet-col"><span></span><span></span><span></span><span></span></div>
+                    <div class="sheet-col"><span></span><span></span><span></span><span></span></div>
+                  </div>
+                </div>
+              </a>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
-                <b>Jianing Chen</b>, Shuangyu Liu, Yuhan Xue, Sitian Qin
-              </font>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.sciencedirect.com/science/article/pii/S0893608026003813" target="_blank" rel="noopener noreferrer">
+                  Attack-resilient adaptive distributed neurodynamic approach for solving noncooperative games
+                </a>
+              </div>
+              <div class="authors">
+                Zhijie Chen, <b>Jianing Chen</b>, Xinwen Bu, Sitian Qin
+              </div>
+              <div class="publish">
+                <span class="venue-badge">Neural Networks 2026</span>
+                <span class="venue-details">Vol. 201, Article 108920</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0893608026003813" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">Neural Networks 2025</span>
-            </div>
-            <div class="tags">
-              [<a class="tag" href="https://www.sciencedirect.com/science/article/pii/S0893608025011062" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
+          </article>
 
-<div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/TCYB.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Fully-distributed neural-network-based approaches for monotonic game with finite-time disturbance rejection
+          <!-- 4. IISE Transactions 2026 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2561570" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/IISE.png" alt="A game-theoretic model for enterprises cloud computational resource allocation based on predefined-time distributed algorithm" loading="lazy">
+              </a>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
-                <b>Jianing Chen</b>, Sichen Qian, Chuangyin Dang, Sitian Qin
-              </font>
-            </div>
-            <div class="publish">
-              <span class="place">IEEE TCYB 2025</span>
-            </div>
-            <div class="tags">
-              [<a class="tag" href="https://ieeexplore.ieee.org/abstract/document/11177589" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
-
-<div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/IISE.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              A game-theoretic model for enterprises cloud computational resource allocation based on predefined-time distributed algorithm
-            </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2561570" target="_blank" rel="noopener noreferrer">
+                  A game-theoretic model for enterprises cloud computational resource allocation based on predefined-time distributed algorithm
+                </a>
+              </div>
+              <div class="authors">
                 Ying Gao, <b>Jianing Chen</b>, Yue Fang, Chuangyin Dang, Qin Su
-              </font>
+              </div>
+              <div class="publish">
+                <span class="venue-badge">IISE Transactions 2026</span>
+                <span class="venue-details">Vol. 58, no. 8, pp. 915–933 (Online 2025)</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2561570" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">IISE Transactions 2025</span>
-            </div>
-            <div class="tags">
-              [<a class="tag" href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2561570?casa_token=vXHd00p6CPgAAAAA%3AkI8sH6fRT6uhqEXxM9zypFq8jbI_Lu7hHhkqEZJnqdXkiSoryZwQu4pdHB6AlRBZUVC12zJPdRA" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
+          </article>
 
-  <div class="pub-list">
-        <div class="pub">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/ROBUST1.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Robust Nash equilibrium seeking based on semi-Markov switching topologies
+          <!-- 5. Neural Networks 2026 (Euler-Lagrange) -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://www.sciencedirect.com/science/article/pii/S0893608025011062" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/NN.png" alt="Disturbed Euler-Lagrange-based neurodynamic approach for nonsmooth noncooperative game with communication delay" loading="lazy">
+              </a>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
-                <b>Jianing Chen</b>, Sitian Qin, Chuangyin Dang
-              </font>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.sciencedirect.com/science/article/pii/S0893608025011062" target="_blank" rel="noopener noreferrer">
+                  Disturbed Euler-Lagrange-based neurodynamic approach for nonsmooth noncooperative game with communication delay
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>, Shuangyu Liu, Yuhan Xue, Sitian Qin
+              </div>
+              <div class="publish">
+                <span class="venue-badge">Neural Networks 2026</span>
+                <span class="venue-details">Vol. 195, Article 108225 (Online 2025)</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0893608025011062" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">Arxiv 2025</span>
-              <span class="place"></span>
+          </article>
+
+          <!-- 6. IEEE TCYB 2026 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://ieeexplore.ieee.org/abstract/document/11177589" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/TCYB.png" alt="Fully-distributed neural-network-based approaches for monotonic game with finite-time disturbance rejection" loading="lazy">
+              </a>
             </div>
-            <div class="tags">
-              [<a class="tag" href="https://arxiv.org/pdf/2504.19229" target="_blank">Paper</a>]
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/11177589" target="_blank" rel="noopener noreferrer">
+                  Fully-distributed neural-network-based approaches for monotonic game with finite-time disturbance rejection
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>, Sichen Qian, Chuangyin Dang, Sitian Qin
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-top">IEEE TCYB 2026</span>
+                <span class="venue-details">IEEE Transactions on Cybernetics, vol. 56, no. 1, pp. 42–53</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://ieeexplore.ieee.org/abstract/document/11177589" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-          </div>
-        </div>
-        
-        <div class="pub">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/NORMAL.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              An adaptive collaborative neurodynamic approach to compute Nash equilibrium in normal-form games
+          </article>
+
+          <!-- 7. ISA Transactions 2025 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://www.sciencedirect.com/science/article/pii/S0019057825005932" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/ISA.png" alt="Predefined-time event-triggered generalized Nash equilibrium seeking for aggregative games and its application to smart charging system" loading="lazy">
+              </a>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
-                <b>Jianing Chen</b>
-              </font>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.sciencedirect.com/science/article/pii/S0019057825005932" target="_blank" rel="noopener noreferrer">
+                  Predefined-time event-triggered generalized Nash equilibrium seeking for aggregative games and its application to smart charging system
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>, Zhijie Chen, Sitian Qin, Xinrui Jiang
+              </div>
+              <div class="publish">
+                <span class="venue-badge">ISA Transactions 2025</span>
+                <span class="venue-details">Vol. 167, pp. 1147–1156</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0019057825005932" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">Arxiv 2025</span>
+          </article>
+
+          <!-- 8. IEEE TAC 2025 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://ieeexplore.ieee.org/abstract/document/10904330" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/TAC.png" alt="Event-triggered adaptive Nash equilibrium seeking algorithm over unbalanced digraph" loading="lazy">
+              </a>
             </div>
-            <div class="tags">
-              [<a class="tag" href="https://arxiv.org/pdf/2503.22969" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
-        
-        <div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/TAC.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Event-triggered adaptive Nash equilibrium seeking algorithm over unbalanced digraph
-            </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10904330" target="_blank" rel="noopener noreferrer">
+                  Event-triggered adaptive Nash equilibrium seeking algorithm over unbalanced digraph
+                </a>
+              </div>
+              <div class="authors">
                 <b>Jianing Chen</b>, Yuxuan Li, Yuhan Xue, Sitian Qin
-              </font>
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-top">IEEE TAC 2025</span>
+                <span class="venue-details">IEEE Transactions on Automatic Control, vol. 70, no. 8, pp. 5507–5514</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://ieeexplore.ieee.org/abstract/document/10904330" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">IEEE TAC 2025</span>
+          </article>
+
+          <!-- 9. arXiv 2025 — Semi-Markov -->
+          <article class="pub" data-selected="false">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://arxiv.org/pdf/2504.19229" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/ROBUST1.png" alt="Robust Nash equilibrium seeking based on semi-Markov switching topologies" loading="lazy">
+              </a>
             </div>
-            <div class="tags">
-              [<a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10904330" target="_blank">Paper</a>]
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://arxiv.org/pdf/2504.19229" target="_blank" rel="noopener noreferrer">
+                  Robust Nash equilibrium seeking based on semi-Markov switching topologies
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>, Sitian Qin, Chuangyin Dang
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-preprint">arXiv 2025</span>
+                <span class="venue-details">arXiv:2504.19229 (Updated May 2026)</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://arxiv.org/pdf/2504.19229" target="_blank" rel="noopener noreferrer">PDF</a>
+                <a class="pub-btn secondary" href="https://arxiv.org/abs/2504.19229" target="_blank" rel="noopener noreferrer">arXiv</a>
+              </div>
             </div>
-          </div>
-        </div>
-        
-        <div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/AUTO.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Adaptive generalized Nash equilibrium seeking algorithm for nonsmooth aggregative game under dynamic event-triggered mechanism
+          </article>
+
+          <!-- 10. arXiv 2025 — Normal-form games -->
+          <article class="pub" data-selected="false">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://arxiv.org/pdf/2503.22969" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/NORMAL.png" alt="An adaptive collaborative neurodynamic approach to compute Nash equilibrium in normal-form games" loading="lazy">
+              </a>
             </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://arxiv.org/pdf/2503.22969" target="_blank" rel="noopener noreferrer">
+                  An adaptive collaborative neurodynamic approach to compute Nash equilibrium in normal-form games
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-preprint">arXiv 2025</span>
+                <span class="venue-details">arXiv:2503.22969</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://arxiv.org/pdf/2503.22969" target="_blank" rel="noopener noreferrer">PDF</a>
+                <a class="pub-btn secondary" href="https://arxiv.org/abs/2503.22969" target="_blank" rel="noopener noreferrer">arXiv</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Automatica 2024 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://www.sciencedirect.com/science/article/pii/S0005109824003297" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/AUTO.png" alt="Adaptive generalized Nash equilibrium seeking algorithm for nonsmooth aggregative game under dynamic event-triggered mechanism" loading="lazy">
+              </a>
+            </div>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.sciencedirect.com/science/article/pii/S0005109824003297" target="_blank" rel="noopener noreferrer">
+                  Adaptive generalized Nash equilibrium seeking algorithm for nonsmooth aggregative game under dynamic event-triggered mechanism
+                </a>
+              </div>
+              <div class="authors">
                 Mengxin Wang, <b>Jianing Chen</b>, Changyun Wen, Sitian Qin
-              </font>
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-top">Automatica (Regular Paper) 2024</span>
+                <span class="venue-details">Vol. 169, Article 111835</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0005109824003297" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">Automatica 2024</span>
+          </article>
+
+          <!-- 12. ICICIP 2024 -->
+          <article class="pub" data-selected="false">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://ieeexplore.ieee.org/abstract/document/10477809" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/ICICIP.png" alt="Distributed Nash equilibrium seeking for high-order dynamics with event-triggered communication" loading="lazy">
+              </a>
             </div>
-            <div class="tags">
-              [<a class="tag" href="https://www.sciencedirect.com/science/article/pii/S0005109824003297" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
-        
-        <div class="pub">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/ICICIP.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              Distributed Nash equilibrium seeking for high-order dynamics with event-triggered communication
-            </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10477809" target="_blank" rel="noopener noreferrer">
+                  Distributed Nash equilibrium seeking for high-order dynamics with event-triggered communication
+                </a>
+              </div>
+              <div class="authors">
                 Zhijie Chen, <b>Jianing Chen</b>, Zexiang Li, Sitian Qin
-              </font>
+              </div>
+              <div class="publish">
+                <span class="venue-badge">ICICIP 2024</span>
+                <span class="venue-details">12th IEEE Int. Conf. on Intelligent Control and Information Processing, pp. 136–143</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://ieeexplore.ieee.org/abstract/document/10477809" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">ICICIP 2024</span>
+          </article>
+
+          <!-- 13. IEEE TNSE 2023/2024 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://ieeexplore.ieee.org/abstract/document/10174661" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/TNSE.png" alt="A distributed optimization algorithm for fixed-time flocking of second-order multiagent systems" loading="lazy">
+              </a>
             </div>
-            <div class="tags">
-              [<a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10477809" target="_blank">Paper</a>]
-            </div>
-          </div>
-        </div>
-        
-        <div class="pub" data-selected="true">
-          <div class="pub-left">
-            <img class="intro-img frame" src="images/TNSE.png">
-          </div>
-          <div class="pub-right">
-            <div class="title">
-              A distributed optimization algorithm for fixed-time flocking of second-order multiagent systems
-            </div>
-            <div class="authors">
-              <font style="font-size: 11pt;">
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10174661" target="_blank" rel="noopener noreferrer">
+                  A distributed optimization algorithm for fixed-time flocking of second-order multiagent systems
+                </a>
+              </div>
+              <div class="authors">
                 <b>Jianing Chen</b>, Yihua Yang, Sitian Qin
-              </font>
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-top">IEEE TNSE 2024</span>
+                <span class="venue-details">IEEE Transactions on Network Science and Engineering, vol. 11, no. 1, pp. 152–162 (Online 2023)</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://ieeexplore.ieee.org/abstract/document/10174661" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div class="publish">
-              <span class="place">IEEE TNSE 2023</span>
+          </article>
+
+          <!-- 14. Information Sciences 2023 -->
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523000567" target="_blank" rel="noopener noreferrer">
+                <img class="intro-img" src="images/IS.png" alt="An adaptive generalized Nash equilibrium seeking algorithm under high-dimensional input dead-zone" loading="lazy">
+              </a>
             </div>
-            <div class="tags">
-              [<a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10174661" target="_blank">Paper</a>]
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523000567" target="_blank" rel="noopener noreferrer">
+                  An adaptive generalized Nash equilibrium seeking algorithm under high-dimensional input dead-zone
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>, Sichen Qian, Sitian Qin
+              </div>
+              <div class="publish">
+                <span class="venue-badge">Information Sciences 2023</span>
+                <span class="venue-details">Vol. 626, pp. 354–369</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523000567" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
+          </article>
+
+          <!-- 15. Ph.D. Thesis (CityUHK 2026) -->
+          <article class="pub" data-selected="false">
+            <div class="pub-left">
+              <a class="pub-thumb-link" href="https://scholars.cityu.edu.hk/en/studentTheses/algorithms-and-applications-for-distributed-nash-equilibrium-seek/" target="_blank" rel="noopener noreferrer" aria-label="View Ph.D. Thesis at CityUHK Scholars">
+                <div class="pub-sheet-placeholder is-thesis">
+                  <div>
+                    <div class="sheet-top">
+                      <span class="sheet-publisher">CityUHK</span>
+                      <span class="sheet-year">2026</span>
+                    </div>
+                    <div class="sheet-journal">Ph.D. Thesis</div>
+                    <div class="sheet-title-mini">Algorithms and Applications for Distributed Nash Equilibrium Seeking in Noncooperative Games under Complex Environments</div>
+                  </div>
+                  <div class="sheet-lines" aria-hidden="true">
+                    <div class="sheet-col"><span></span><span></span><span></span><span></span></div>
+                    <div class="sheet-col"><span></span><span></span><span></span><span></span></div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="pub-right">
+              <div class="title">
+                <a href="https://scholars.cityu.edu.hk/en/studentTheses/algorithms-and-applications-for-distributed-nash-equilibrium-seek/" target="_blank" rel="noopener noreferrer">
+                  Algorithms and Applications for Distributed Nash Equilibrium Seeking in Noncooperative Games under Complex Environments
+                </a>
+              </div>
+              <div class="authors">
+                <b>Jianing Chen</b>
+              </div>
+              <div class="publish">
+                <span class="venue-badge is-thesis">Ph.D. Thesis 2026</span>
+                <span class="venue-details">Department of Systems Engineering, City University of Hong Kong</span>
+              </div>
+              <div class="tags">
+                <a class="pub-btn" href="https://scholars.cityu.edu.hk/en/studentTheses/algorithms-and-applications-for-distributed-nash-equilibrium-seek/" target="_blank" rel="noopener noreferrer">Thesis (CityUHK Scholars)</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Selected Honors & Awards -->
+      <section id="awards" class="section-card">
+        <h1 class="md-heading">
+          <i class="fa fa-trophy" aria-hidden="true"></i>
+          Selected Honors &amp; Awards
+        </h1>
+
+        <ul class="awards-list">
+          <li>
+            <span class="award-year">2026</span>
+            <span class="award-text">Outstanding Doctoral Dissertation Award <span class="award-org">· Harbin Institute of Technology</span></span>
+          </li>
+          <li>
+            <span class="award-year">2026</span>
+            <span class="award-text">Outstanding Graduate (Ph.D. Level) <span class="award-org">· Harbin Institute of Technology</span></span>
+          </li>
+          <li>
+            <span class="award-year">2025</span>
+            <span class="award-text">National Scholarship for Doctoral Students</span>
+          </li>
+          <li>
+            <span class="award-year">2024</span>
+            <span class="award-text">
+              <a href="images/tuoju.pdf" target="_blank" rel="noopener noreferrer">Youth Talent Support Engineering Doctoral Program (中国科协青年人才托举工程博士生专项计划)</a>
+            </span>
+          </li>
+          <li>
+            <span class="award-year">2021</span>
+            <span class="award-text">First Class Postgraduate Studentship <span class="award-org">· Harbin Institute of Technology</span></span>
+          </li>
+          <li>
+            <span class="award-year">2021</span>
+            <span class="award-text">Outstanding Graduate (Undergraduate Level) <span class="award-org">· Harbin Institute of Technology</span></span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Academic Services -->
+      <section id="academicservices" class="section-card">
+        <h1 class="md-heading">
+          <i class="fa fa-university" aria-hidden="true"></i>
+          Academic Services
+        </h1>
+
+        <div class="reviewer-group">
+          <div class="reviewer-title">Conference Reviewer</div>
+          <div class="reviewer-section">
+            <div class="reviewer-column">IEEE Conference on Decision and Control (CDC)</div>
           </div>
         </div>
 
-        <div class="pub" data-selected="true">
-      <div class="pub-left">
-        <img class="intro-img frame" src="images/IS.png">
-      </div>
-      <div class="pub-right">
-        <div class="title">
-          An adaptive generalized Nash equilibrium seeking algorithm under high-dimensional input dead-zone
+        <div class="reviewer-group">
+          <div class="reviewer-title">Journal Reviewer</div>
+          <div class="reviewer-section">
+            <div class="reviewer-column">IEEE Transactions on Automatic Control</div>
+            <div class="reviewer-column">Automatica</div>
+            <div class="reviewer-column">IEEE Transactions on Cybernetics</div>
+            <div class="reviewer-column">IEEE Transactions on Control of Network Systems</div>
+            <div class="reviewer-column">IEEE Control Systems Letters</div>
+            <div class="reviewer-column">Neural Networks</div>
+            <div class="reviewer-column">Nonlinear Dynamics</div>
+            <div class="reviewer-column">International Journal of Systems Science</div>
+            <div class="reviewer-column">Neurocomputing</div>
+            <div class="reviewer-column">The Journal of Supercomputing</div>
+          </div>
         </div>
-        <div class="authors">
-          <font style="font-size: 11pt;">
-            <b>Jianing Chen</b>, Sichen Qian, Sitian Qin
-          </font>
+      </section>
+
+      <!-- Visitor Map -->
+      <div class="visitor-map-wrap">
+        <div class="visitor-map-card">
+          <a href="https://mapmyvisitors.com/web/1c3i3" target="_blank" rel="noopener noreferrer" title="Visit tracker">
+            <img src="https://mapmyvisitors.com/map.png?d=Ytzi1E8KzsRb6_91Pq2evrMawY1WFeGK7C7_F11grfU&amp;cl=ffffff" alt="Visit tracker" loading="lazy">
+          </a>
         </div>
-        <div class="publish">
-          <span class="place">Information Sciences 2023</span>
-          <span class="place"></span>
-        </div>
-        <div class="tags">
-          [<a class="tag" href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523000567" target="_blank">Paper</a>]
-                 </div>
       </div>
+
     </div>
-        
-    
+  </main>
 
-	    
-	      
-      </div>
-    </div>
-
-    
-
-  </div>
-</div>
-</div>
-	
-<!-- JavaScript to handle button clicks -->
-
-<script>
-  const repos = [
-    { owner: "alibaba-damo-academy", repo: "WorldVLA", starId: "star-count", forkId: "fork-count" },
-    { owner: "GAI4Manipulation", repo: "AwesomeGAIManipulation", starId: "star-count-2", forkId: "fork-count-2" },
-    { owner: "Jun-CEN", repo: "CMDFusion", starId: "star-count-3", forkId: "fork-count-3" },
-    { owner: "Jun-CEN", repo: "SegmentAnyRGBD", starId: "star-count-4", forkId: "fork-count-4" },
-    { owner: "Jun-CEN", repo: "PSL", starId: "star-count-5", forkId: "fork-count-5" },
-    { owner: "Jun-CEN", repo: "Unified-Open-Set-Recognition", starId: "star-count-6", forkId: "fork-count-6" },
-    { owner: "Jun-CEN", repo: "Open-world-3D-semantic-segmentation", starId: "star-count-7", forkId: "fork-count-7" },
-    { owner: "Jun-CEN", repo: "Open-World-Semantic-Segmentation", starId: "star-count-8", forkId: "fork-count-8" },
-    { owner: "Jingkang50", repo: "PSG4D", starId: "star-count-9", forkId: "fork-count-9" },
-    { owner: "youquanl", repo: "Segment-Any-Point-Cloud", starId: "star-count-10", forkId: "fork-count-10" }
-  ];
-
-  async function loadGitHubStats() {
-    for (const { owner, repo, starId, forkId } of repos) {
-      try {
-        const res = await fetch(`https://api.github.com/repos/${owner}/${repo}`);
-        if (!res.ok) throw new Error("GitHub API error");
-        const data = await res.json();
-        document.getElementById(starId).innerText = data.stargazers_count ?? "–";
-        document.getElementById(forkId).innerText = data.forks_count ?? "–";
-      } catch (e) {
-        console.error(`Failed to load stats for ${owner}/${repo}`, e);
-        document.getElementById(starId).innerText = "–";
-        document.getElementById(forkId).innerText = "–";
-      }
-    }
-  }
-
-  loadGitHubStats();
-</script>
-
-<div class="wrapper">
-  <div id="awards" class="bio">
-    <h1 class="md-heading text-left">
-      <i class="fa fa-tasks" aria-hidden="true"></i>
-      Selected Honors & Awards
-    </h1>
-    <ul>
-<li> Outstanding Doctoral Dissertation Award, HIT, 2026.</li>
-<li> Outstanding Graduate, HIT (Ph.D. Level), 2026.</li>
-<li> National Scholarship for Doctoral Students, 2025.</li>
-  	<li> <a href="images/tuoju.pdf" target="_blank">Youth Talent Support Engineering Doctoral Program (中国科协青年人才托举工程博士生专项计划) 2024</a></li>
-	<li> First Class Postgraduate Studentship, HIT, 2021.</li>
-	<li> Outstanding Graduate, HIT (Undergraduate Level), 2021.</li>
-    </ul>
-  </div>
-</div>
-
-<style>
-  .reviewer-section {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 8px;
-  }
-
-  .reviewer-column {
-    flex: 1 1 50%;
-    box-sizing: border-box;
-    padding-right: 20px;
-    font-size: 0.85em; /* 字体略微变小 */
-    line-height: 1.6;
-    position: relative;
-    padding-left: 1em;
-    margin-bottom: 4px;
-  }
-
-  .reviewer-column::before {
-    content: "•";
-    position: absolute;
-    left: 0;
-    color: #555;
-  }
-
-  @media (max-width: 600px) {
-    .reviewer-column {
-      flex: 1 1 100%;
-    }
-  }
-
-  .reviewer-title {
-    margin-top: 12px;
-    font-weight: bold;
-  }
-</style>
-
-<div class="wrapper">
-  <div id="academicservices" class="bio">
-    <div class="bio-body" style="overflow:hidden;">
-      <h1 class="md-heading text-left">
-        <i class="fa fa-tasks" aria-hidden="true"></i>
-        Academic Services
-      </h1>  
-
-      <div class="reviewer-title">Conference Reviewer:</div>
-      <div class="reviewer-section">
-        <div class="reviewer-column">IEEE Conference on Decision and Control</div>
-      </div>
-
-      <div class="reviewer-title">Journal Reviewer:</div>
-      <div class="reviewer-section">
-	<div class="reviewer-column">IEEE Transactions on Automatic Control</div>
-        <div class="reviewer-column">Automatica</div>
-        <div class="reviewer-column">IEEE Transactions on Cybernetics</div>
-	<div class="reviewer-column">IEEE Transactions on Control of Network Systems</div>
-	<div class="reviewer-column">IEEE Control Systems Letters</div>
-        <div class="reviewer-column">Neural Networks</div>
-        <div class="reviewer-column">Nonlinear Dynamics</div>
-        <div class="reviewer-column">International Journal of Systems Science</div>
-	<div class="reviewer-column">Neurocomputing</div>
-	<div class="reviewer-column">The Journal of Supercomputing</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-
-<div style="display: flex; justify-content: center; align-items: center; margin-bottom: 20px;">
-  <div style="max-width: 400px; width: 100%; text-align: center;">
-    <a href="https://mapmyvisitors.com/web/1c3i3" title="Visit tracker">
-      <img src="https://mapmyvisitors.com/map.png?d=Ytzi1E8KzsRb6_91Pq2evrMawY1WFeGK7C7_F11grfU&cl=ffffff" style="max-width: 100%; height: auto; border-radius: 5px;" alt="Visit tracker" />
-    </a>
-  </div>
-</div>
-
-
-<footer class="site-footer">
-  <div class="wrapper">
-    <div class="footer-col-wrapper">
-      <div class="footer-col  footer-col-1">
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrapper footer-grid">
+      <div class="footer-col-1">
         <ul class="contact-list">
-          <li>Personal Email:</li>
-          <li><a href="mailto:">chenjianing6511 [at] outlook.com</a></li>
+          <li class="contact-label">Jianing CHEN · KIOS, University of Cyprus</li>
+          <li><a href="mailto:chenjianing6511@outlook.com">chenjianing6511 [at] outlook.com</a></li>
         </ul>
       </div>
 
-      <div class="footer-col  footer-col-2">
-          <a href="https://scholar.google.com/citations?hl=zh-CN&user=QU-EMgYAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" class="icon-button github">
-          <i class="ai ai-google-scholar-square icon-github"></i>
+      <div class="footer-col-2">
+        <div class="social-media" aria-label="Footer social links">
+          <a href="https://scholar.google.com/citations?user=QU-EMgYAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer" class="icon-button scholar" title="Google Scholar" aria-label="Google Scholar">
+            <i class="ai ai-google-scholar-square" aria-hidden="true"></i>
             <span></span>
           </a>
-         
-          <a href="work/Jianing CV.pdf" target="_blank" class="icon-button github">
-            <i class="ai ai-cv icon-github"></i>
+          <a href="https://orcid.org/0009-0009-7974-4929" target="_blank" rel="noopener noreferrer" class="icon-button orcid" title="ORCID" aria-label="ORCID">
+            <i class="ai ai-orcid" aria-hidden="true"></i>
             <span></span>
           </a>
-
-<a href="mailto:chenjianing6511@outlook.com" target="_blank" class="icon-button linkedin">
-            <i class="fa fa-envelope icon-linkedin"></i>
+          <a href="https://github.com/Jianing12138" target="_blank" rel="noopener noreferrer" class="icon-button github" title="GitHub" aria-label="GitHub">
+            <i class="fa fa-github" aria-hidden="true"></i>
             <span></span>
           </a>
-
+          <a href="work/Jianing CV.pdf" target="_blank" rel="noopener noreferrer" class="icon-button cv" title="Curriculum Vitae" aria-label="Curriculum Vitae">
+            <i class="ai ai-cv" aria-hidden="true"></i>
+            <span></span>
+          </a>
+          <a href="mailto:chenjianing6511@outlook.com" class="icon-button email" title="Email" aria-label="Email">
+            <i class="fa fa-envelope" aria-hidden="true"></i>
+            <span></span>
+          </a>
+        </div>
       </div>
-	<div class="footer-col footer-col-3">
-    	<!--<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fwillhua127.github.io&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a> -->
-	<!-- <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?user=Lxe71v4AAAAJ&hl=en&url=https%3A%2F%2Fscholar.google.com%2Fcitations&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a> -->
-		<p class="text">Last updated: Sep, 2025.<br>The style of this website is borrowed from <a href='https://leoyuan.site/' target="_blank">Zeqing Yuan's</a>.</p>
-	</div>
-  </div>
-  </div>
 
-</footer>
-    <div class="back-to-top">Top</div>
+      <div class="footer-col-3">
+        <p>Last updated: Dec, 2026.<br>The style of this website is borrowed from <a href="https://leoyuan.site/" target="_blank" rel="noopener noreferrer">Zeqing Yuan's</a>.</p>
+      </div>
+    </div>
+  </footer>
 
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fa fa-chevron-up" aria-hidden="true"></i>
+  </button>
 
-<script>
-  const showSelectedBtn = document.getElementById('show-selected-btn');
-  const showAllBtn = document.getElementById('show-all-btn');
-  const publications = document.querySelectorAll('.pub');
-
-  // 1. 点击 Show Representative 按钮的逻辑
-  showSelectedBtn.addEventListener('click', function() {
-    publications.forEach(pub => {
-      if (pub.getAttribute('data-selected') === 'true') {
-        pub.style.display = 'flex';  // 注意：这里必须用 flex
-      } else {
-        pub.style.display = 'none';  // 隐藏其他的
-      }
-    });
-  });
-
-  // 2. 点击 Show All 按钮的逻辑
-  showAllBtn.addEventListener('click', function() {
-    publications.forEach(pub => {
-      pub.style.display = 'flex';    // 全部恢复为 flex 布局
-    });
-  });
-
-  // 3. 关键：网页加载完成后，自动触发一次 "Show Representative" 点击事件
-  document.addEventListener("DOMContentLoaded", function() {
-    showSelectedBtn.click();
-  });
-</script>
-
-<script type="text/javascript">
-jQuery(document).ready(function() {
-    var offset = 220;
-    var duration = 500;
-    jQuery(window).scroll(function() {
-        if (jQuery(this).scrollTop() > offset) {
-            jQuery('.back-to-top').fadeIn(duration);
-        } else {
-            jQuery('.back-to-top').fadeOut(duration);
-        }
-    });
-    jQuery('.back-to-top').click(function(event) {
-        event.preventDefault();
-        jQuery('html, body').animate({scrollTop: 0}, duration);
-        return false;
-    })
-});
-</script>
-  </body>
-
-<!--
   <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+    (function () {
+      'use strict';
 
-  ga('create', 'UA-60071442-1', 'auto');
-  ga('send', 'pageview');
-</script>
--->
+      /* 1. Publications Representative / All Filter */
+      const showSelectedBtn = document.getElementById('show-selected-btn');
+      const showAllBtn = document.getElementById('show-all-btn');
+      const publications = Array.from(document.querySelectorAll('#publications .pub'));
 
-<!--<script src="custom-pub.js"></script>-->
+      function setPubFilter(mode) {
+        const isSelectedOnly = mode === 'selected';
+        publications.forEach(function (pub) {
+          const hide = isSelectedOnly && pub.getAttribute('data-selected') !== 'true';
+          pub.classList.toggle('is-hidden', hide);
+        });
+        showSelectedBtn.classList.toggle('is-active', isSelectedOnly);
+        showSelectedBtn.setAttribute('aria-pressed', String(isSelectedOnly));
+        showAllBtn.classList.toggle('is-active', !isSelectedOnly);
+        showAllBtn.setAttribute('aria-pressed', String(!isSelectedOnly));
+      }
+
+      if (showSelectedBtn && showAllBtn) {
+        showSelectedBtn.addEventListener('click', function () { setPubFilter('selected'); });
+        showAllBtn.addEventListener('click', function () { setPubFilter('all'); });
+        setPubFilter('selected');
+      }
+
+      /* 2. Mobile Navigation Menu Toggle */
+      const siteNav = document.getElementById('site-nav');
+      const menuToggle = document.getElementById('menu-toggle');
+      const navLinks = Array.from(document.querySelectorAll('.site-nav .page-link'));
+
+      if (siteNav && menuToggle) {
+        menuToggle.addEventListener('click', function () {
+          const open = siteNav.classList.toggle('is-open');
+          menuToggle.setAttribute('aria-expanded', String(open));
+        });
+
+        navLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            siteNav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+
+        document.addEventListener('click', function (e) {
+          if (!siteNav.contains(e.target)) {
+            siteNav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      /* 3. Active Section Highlighting on Scroll */
+      const sections = navLinks
+        .map(function (link) {
+          const target = link.getAttribute('href');
+          return target && target.startsWith('#') ? document.querySelector(target) : null;
+        })
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            const id = '#' + entry.target.id;
+            navLinks.forEach(function (link) {
+              link.classList.toggle('is-active', link.getAttribute('href') === id);
+            });
+          });
+        }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+
+        sections.forEach(function (sec) { observer.observe(sec); });
+      }
+
+      /* 4. Smooth Back-to-Top Button */
+      const backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        window.addEventListener('scroll', function () {
+          backToTop.classList.toggle('is-visible', window.scrollY > 260);
+        }, { passive: true });
+
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+</body>
 </html>
