@@ -1342,18 +1342,57 @@ button:focus-visible {
 }
 
 @media screen and (max-width: 680px) {
+  body {
+    font-size: 14.5px;
+    line-height: 1.66;
+    -webkit-tap-highlight-color: rgba(155, 48, 34, 0.12);
+  }
+
+  .wrapper {
+    padding: 0 12px;
+  }
+
+  .page-content {
+    padding: 18px 0 12px;
+  }
+
+  .section-card {
+    padding: 20px 16px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+  }
+
+  .md-heading {
+    font-size: 20px;
+    gap: 8px;
+    margin-bottom: 16px;
+    padding-bottom: 9px;
+    align-items: flex-start;
+  }
+
+  .md-heading > i {
+    font-size: 17px;
+    width: 20px;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
   .header-inner {
     justify-content: space-between;
+    min-height: 52px;
   }
 
   .site-brand-mobile {
     display: inline-block;
+    font-size: 16.5px;
   }
 
   .menu-toggle {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    min-width: 40px;
+    min-height: 36px;
   }
 
   .site-nav .trigger {
@@ -1363,12 +1402,14 @@ button:focus-visible {
     left: 0;
     right: 0;
     background: rgba(255, 255, 255, 0.98);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border-light);
-    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.10);
     flex-direction: column;
     align-items: stretch;
-    padding: 10px 16px 14px;
-    gap: 4px;
+    padding: 8px 12px 12px;
+    gap: 2px;
   }
 
   .site-nav.is-open .trigger {
@@ -1376,46 +1417,105 @@ button:focus-visible {
   }
 
   .site-nav .page-link {
-    padding: 9px 12px;
+    padding: 11px 14px;
+    font-size: 15px;
+    border-radius: 8px;
   }
 
   .site-nav .page-link::after {
     display: none;
   }
 
+  /* Hero on mobile: compact card so UCY dome/sky frames it nicely */
   .cover {
-    padding: 28px 16px;
+    padding: 24px 12px;
     min-height: auto;
+  }
+
+  .shallow-bg {
+    background-position: center 36%;
   }
 
   .profile-wrapper {
     flex-direction: column;
     text-align: center;
-    padding: 26px 22px;
-    gap: 18px;
+    padding: 22px 18px 20px;
+    gap: 14px;
+    border-radius: 16px;
   }
 
   .profile-col-2 {
     text-align: center;
+    width: 100%;
   }
 
   .circle-img {
-    width: 132px;
-    height: 132px;
+    width: 114px;
+    height: 114px;
+    border-width: 3px;
   }
 
   #my-name {
-    font-size: 27px;
+    font-size: 25px;
+    margin-bottom: 5px;
   }
 
-  #my-email,
-  .social-media {
+  #my-role {
+    font-size: 12.5px;
+    padding: 2px 10px;
+    margin-bottom: 7px;
+  }
+
+  #my-title {
+    font-size: 14px;
+    line-height: 1.48;
+    margin-bottom: 6px;
+  }
+
+  #my-email {
+    font-size: 13px;
+    margin-bottom: 14px;
     justify-content: center;
   }
 
-  /* Collapse alternating timeline into clean single left-axis timeline */
+  .social-media {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .icon-button {
+    width: 38px;
+    height: 38px;
+    font-size: 17.5px;
+  }
+
+  /* Bio section on mobile */
+  .bio-intro {
+    font-size: 14.5px;
+    margin-bottom: 20px;
+  }
+
+  .sub-heading {
+    font-size: 15.5px;
+    margin-bottom: 12px;
+  }
+
+  .interest-name {
+    font-size: 14.5px;
+  }
+
+  .interest-tag {
+    font-size: 12px;
+    padding: 2px 9px;
+  }
+
+  /* Experiences: clean tight left-axis timeline */
+  .timeline-body {
+    padding: 4px 0 0;
+  }
+
   .timeline-body::before {
-    left: 10px;
+    left: 7px;
     transform: none;
   }
 
@@ -1424,49 +1524,250 @@ button:focus-visible {
   .timeline-item:nth-child(even) {
     width: 100%;
     margin: 0;
-    padding: 0 0 18px 32px;
+    padding: 0 0 14px 23px;
     text-align: left;
+  }
+
+  .timeline-item:last-child {
+    padding-bottom: 0;
   }
 
   .timeline-item:nth-child(odd)::before,
   .timeline-item:nth-child(even)::before {
-    left: 4px;
+    left: 2px;
     right: auto;
+    top: 16px;
+    width: 11px;
+    height: 11px;
+    border-width: 2.5px;
   }
 
   .timeline-item:nth-child(even) .timeline-date {
     flex-direction: row;
   }
 
-  /* Publications on mobile: stack cleanly without hiding venue */
+  .timeline-card {
+    padding: 13px 14px;
+  }
+
+  .timeline-date {
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .org-logo {
+    height: 24px;
+    max-width: 72px;
+  }
+
+  .timeline-title {
+    font-size: 14.5px;
+  }
+
+  .timeline-desc,
+  .timeline-host {
+    font-size: 13px;
+  }
+
+  /* Publications header: keep toggle + Scholar link neatly aligned in one row */
+  .pub-header-row {
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+  }
+
+  .pub-controls {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .custom-button {
+    font-size: 12px;
+    padding: 4px 9px;
+    white-space: nowrap;
+  }
+
+  .scholar-jump {
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  /* Publications cards: compact horizontal side-by-side layout on mobile */
+  .pub-list {
+    gap: 12px;
+  }
+
   .pub {
-    flex-direction: column;
-    gap: 14px;
-    padding: 16px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 13px 12px;
   }
 
   .pub-left {
-    width: 100%;
-    flex: none;
-    display: flex;
-    justify-content: center;
+    flex: 0 0 76px;
+    width: 76px;
+  }
+
+  .pub-left img.intro-img {
+    width: 74px;
+    height: 98px;
+    padding: 2px;
+    border-radius: 3px;
+  }
+
+  .pub-sheet-placeholder {
+    width: 74px;
+    height: 98px;
+    padding: 6px 5px 5px;
+    border-radius: 3px;
+  }
+
+  .sheet-top {
+    padding-bottom: 2px;
+    margin-bottom: 3px;
+  }
+
+  .sheet-publisher,
+  .sheet-year {
+    font-size: 5.5px;
+  }
+
+  .sheet-journal {
+    font-size: 7px;
+    margin-bottom: 3px;
+  }
+
+  .sheet-title-mini {
+    font-size: 5.5px;
+    line-height: 1.2;
+    -webkit-line-clamp: 3;
+    margin-bottom: 3px;
+  }
+
+  .sheet-lines {
+    gap: 3px;
+  }
+
+  .sheet-col {
+    gap: 2px;
+  }
+
+  .sheet-col span {
+    height: 1.5px;
+  }
+
+  .pub-right {
+    padding-top: 0;
+  }
+
+  .pub-right .title {
+    font-size: 14px;
+    line-height: 1.38;
+    margin-bottom: 4px;
+  }
+
+  .pub-right .authors {
+    font-size: 12.5px;
+    line-height: 1.45;
+    margin-bottom: 6px;
+  }
+
+  .pub-right .publish {
+    gap: 4px 6px;
+    margin-bottom: 7px;
+  }
+
+  .venue-badge {
+    font-size: 11px;
+    padding: 1px 7px;
+  }
+
+  .venue-details {
+    font-size: 11.5px;
+    line-height: 1.35;
+  }
+
+  .pub-btn {
+    font-size: 11.5px;
+    padding: 2px 9px;
+  }
+
+  /* Awards & Academic Services on mobile */
+  .awards-list {
+    gap: 8px;
+  }
+
+  .awards-list li {
+    grid-template-columns: 48px 1fr;
+    gap: 10px;
+    padding: 6px 2px;
+  }
+
+  .award-year {
+    font-size: 11.5px;
+    padding: 2px 6px;
+  }
+
+  .award-text {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .award-org {
+    font-size: 13px;
   }
 
   .reviewer-section {
     grid-template-columns: 1fr;
-    gap: 6px;
+    gap: 5px;
   }
 
-  .awards-list li {
-    grid-template-columns: 54px 1fr;
-    gap: 10px;
-    padding: 6px 4px;
+  .reviewer-column {
+    font-size: 13.5px;
+  }
+
+  .visitor-map-wrap {
+    margin: 4px 0 20px;
+  }
+
+  .visitor-map-card {
+    padding: 10px 12px;
+  }
+
+  .site-footer {
+    padding: 22px 0 56px;
+    font-size: 13px;
   }
 
   .back-to-top {
-    bottom: 18px;
-    right: 18px;
-    width: 40px;
-    height: 40px;
+    bottom: 16px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    font-size: 13px;
+  }
+}
+
+/* Extra-narrow phone safeguard (<= 360px) */
+@media screen and (max-width: 360px) {
+  .icon-button {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+
+  .pub-left {
+    flex: 0 0 64px;
+    width: 64px;
+  }
+
+  .pub-left img.intro-img,
+  .pub-sheet-placeholder {
+    width: 62px;
+    height: 84px;
   }
 }
